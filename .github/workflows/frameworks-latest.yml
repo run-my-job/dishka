@@ -9,7 +9,7 @@ on:
 
 jobs:
   cpython:
-    runs-on: ${{ matrix.os }}
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
         os:
